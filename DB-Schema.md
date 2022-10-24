@@ -1,1 +1,1 @@
-![db schema ](https://i.ibb.co/jvYv0tt/db-schema.png)
+![db schema ](https://i.ibb.co/qYcHZ2J/dbSchema.png)
