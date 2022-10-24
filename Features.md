@@ -1,6 +1,27 @@
-New account creation, log in, log out, and guest/demo login
-Users can sign up, log in, and log out.
-Users can use a demo log in to try the site.
-Users can't use certain features without logging in (like adding food or drinks to order).
-Logged in users are directed to the home page.
-Logged out users are directed to the landing page, displaying sign in or sign up options
+##  New account creation, log in, log out, and guest/demo login
+- Users can sign up, log in, and log out.
+- Users can use a demo log in to try the site.
+- Users can't use certain features without logging in (like adding food or drinks to order).
+- Logged in users are directed to the home page.
+- Logged out users are directed to the landing page, displaying sign in or sign up options
+
+
+## Items
+- Logged in users can see all the items
+- Logged in users can add items to order
+- Logged in users that own an item can edit that item.(will need approval)
+- Logged in users that own an item can delete that item.(will need approval)
+
+
+## Reviews
+- Logged in users that have "purchased" an item can leave a review on that item.
+- All users can see reviews left on items.
+- Logged in users that have left a review can edit or delete that review.
+
+## Order
+- Logged in users can add items to their shopping cart from an item page.
+- Logged in users can update the number of items or remove the item from the shopping cart.
+- Logged in users can checkout by using their payment card or redeem using stars
+
+## Search
+- Any user can search for items. (bonus)
