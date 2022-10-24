@@ -26,8 +26,15 @@
 ## Search (Bonus)
 - Any user can search for items.
 
+## Reward (Bonus)
+- Any logged in user can view their rewards
+- Any logged in user can redeem using their stars
+
 ## History (Bonus)
 - Logged in users can see their purchase history
 
 ## Card (Bonus)
 - Logged in users can view their balance and add more money to their card
+
+## Find a store(Bonus)
+- Logged in users can view the store close to them
