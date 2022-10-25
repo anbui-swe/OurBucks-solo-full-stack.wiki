@@ -169,6 +169,7 @@ Returns all the items.
           "price": 5.25,
           "image_url": "image.url",
           "drink_category": "Cold Brew",
+         }
           ],
           "Reviews":[
             {
@@ -181,5 +182,58 @@ Returns all the items.
           ]
         }
       ]
+    }
+    ```
+### Get details of a Item from an id
+
+Returns the details of an item specified by its id.
+
+* Require Authentication: false
+* Request
+  * Method: GET
+  * URL: /api/items/:itemId
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+          "id": 1,
+          "name": "Chocolate Cream Cold Brew",
+          "description": "Humanity has long been obsessed with eating small,",
+          "calories": 250,
+          "price": 5.25,
+          "image_url": "image.url",
+            }
+          ],
+          "Reviews":[
+            {
+                "id": 1,
+                "item_id": 1,
+                "user_id": 2,
+                "star_rating":5,
+
+            }
+          ]
+    }
+    ```
+
+* Error response: Couldn't find a Item with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+
+    {
+      "errors": [
+        "message": "Item couldn't be found",
+      ]
+      "statusCode": 404
     }
     ```
