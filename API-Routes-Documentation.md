@@ -140,4 +140,46 @@ user's information.
     }
 
     ```
+## ITEMS
 
+### Get all Items
+
+Returns all the items.
+
+* Require Authentication: false
+* Request
+  * Method: GET
+  * URL: /api/items
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "Items":[
+        {
+          "id": 1,
+          "name": "Chocolate Cream Cold Brew",
+          "description": "Cold Brew sweetened with vanilla syrup and topped with a silky, chocolaty cream cold foam.",
+          "calories": 250,
+          "price": 5.25,
+          "image_url": "image.url",
+          "drink_category": "Cold Brew",
+          ],
+          "Reviews":[
+            {
+                "id": 1,
+                "item_id": 1,
+                "user_id": 2,
+                "star_rating": 5,
+
+            }
+          ]
+        }
+      ]
+    }
+    ```
