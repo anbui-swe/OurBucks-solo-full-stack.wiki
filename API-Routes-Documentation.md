@@ -298,3 +298,39 @@ Updates and returns an existing item.
       "statusCode": 404
     }
     ```
+### Delete a customized item
+
+Deletes an existing item.
+
+* Require Authentication: true
+* Require proper authorization: Item must belong to the current user
+* Request
+  * Method: DELETE
+  * URL: /api/items/:customizedItemId
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Successfully deleted",
+      "statusCode": 200
+    }
+    ```
+
+* Error response: Couldn't find an Item with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Item couldn't be found",
+      "statusCode": 404
+    }
+    ```
