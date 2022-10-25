@@ -180,8 +180,6 @@ Returns all the items.
 
             }
           ]
-        }
-      ]
     }
     ```
 ### Get details of a Item from an id
@@ -208,8 +206,8 @@ Returns the details of an item specified by its id.
           "calories": 250,
           "price": 5.25,
           "image_url": "image.url",
-            }
-          ],
+           
+          ,
           "Reviews":[
             {
                 "id": 1,
@@ -234,6 +232,69 @@ Returns the details of an item specified by its id.
       "errors": [
         "message": "Item couldn't be found",
       ]
+      "statusCode": 404
+    }
+    ```
+### Edit a customized item
+
+Updates and returns an existing item.
+
+* Require Authentication: true
+* Require proper authorization: Item must belong to the current user
+* Request
+  * Method: PUT
+  * URL: /api/items/:customizedItemId
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "user_id": 1,
+       "item_id": 1,
+       "customization_options: []
+    }
+    ```
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "id": 1,
+      "owner_id": 1,
+      
+    }
+    ```
+
+* Error Response: Body validation error
+  * Status Code: 400
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Validation Error",
+      "statusCode": 400,
+      "errors": {
+
+      }
+    }
+    ```
+
+* Error response: Couldn't find a customized item with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Item couldn't be found",
       "statusCode": 404
     }
     ```
