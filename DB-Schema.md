@@ -1,4 +1,4 @@
-![db schema ](https://i.ibb.co/dJwfs47/Screen-Shot-2022-10-26-at-3-28-54-PM.png)
+![db schema ](https://i.ibb.co/J7g8Njx/Screen-Shot-2022-10-26-at-4-43-52-PM.png)
 
 
 ## Backend Routes 
