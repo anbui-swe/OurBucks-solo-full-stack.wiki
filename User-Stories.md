@@ -1,5 +1,5 @@
 
-## Order
+## Order items
 
 ### As a logged in user, the order page should be a location that I can see the items that I wish to purchase and make changes to those items.
 
